@@ -1,0 +1,6 @@
+[Uname(62)]$ git push hogework master
+error: src refspec master does not match any.
+error: failed to push some refs to 'hogework'
+[Uname(63)]$ git branch -a
+* hogework
+  remotes/origin/master
